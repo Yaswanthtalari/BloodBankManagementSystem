@@ -1,0 +1,111 @@
+/* ======================
+   GLOBAL STYLES
+====================== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+/* ======================
+   SIDEBAR
+====================== */
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    position: fixed;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding-top: 30px;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 15px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* ======================
+   MAIN CONTENT
+====================== */
+.main {
+    margin-left: 250px;
+    padding: 40px;
+}
+
+/* ======================
+   CARDS
+====================== */
+.card {
+    background: rgba(255,255,255,0.1);
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    backdrop-filter: blur(8px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* ======================
+   BUTTONS
+====================== */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #00c6ff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #0072ff;
+}
+
+/* ======================
+   TABLE
+====================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background: rgba(0,0,0,0.3);
+}
+
+/* ======================
+   INPUTS
+====================== */
+input {
+    padding: 10px;
+    width: 250px;
+    border-radius: 6px;
+    border: none;
+    margin-bottom: 15px;
+}
